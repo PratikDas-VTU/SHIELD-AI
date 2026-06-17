@@ -1,0 +1,39 @@
+Message-ID: <08aabab0-eb9d-4331-a789-45a8369411aa@secure-msg-center.org>
+Date: Wed, 17 Jun 2026 09:38:17 +0000
+Subject: Authenticator Migration
+From: it-support@secure-msg-center.org
+To: employee@company.com
+Authentication-Results: spf=pass
+ smtp.mailfrom=it-support@secure-msg-center.org; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2311855508350037952=="
+
+--===============2311855508350037952==
+Content-Type: multipart/alternative;
+ boundary="===============1885706098206563151=="
+
+--===============1885706098206563151==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============1885706098206563151==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Scan the attached QR code to setup your new MFA token.</p></bo=
+dy></html>
+
+--===============1885706098206563151==--
+
+--===============2311855508350037952==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="mfa_setup.png"
+MIME-Version: 1.0
+
+ZHVtbXkgZGF0YQ==
+
+--===============2311855508350037952==--

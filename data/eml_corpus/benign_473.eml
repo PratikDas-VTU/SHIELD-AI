@@ -1,0 +1,39 @@
+Message-ID: <fafb0ce9-755c-4c8f-97db-ef9b72aac0ce@example.com>
+Date: Wed, 17 Jun 2026 09:38:15 +0000
+Subject: Invoice 40192
+From: user77@example.com
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=user77@example.com; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7737628641868751121=="
+
+--===============7737628641868751121==
+Content-Type: multipart/alternative;
+ boundary="===============4530384734164831878=="
+
+--===============4530384734164831878==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============4530384734164831878==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hello, please see the attached document or let me know if you =
+have questions.</p></body></html>
+
+--===============4530384734164831878==--
+
+--===============7737628641868751121==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="document.pdf"
+MIME-Version: 1.0
+
+ZHVtbXkgZGF0YQ==
+
+--===============7737628641868751121==--

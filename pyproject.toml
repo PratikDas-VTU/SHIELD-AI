@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "shield"
+version = "0.3.0"
+description = "SHIELD Core Engine, Threat Intel, and ML Fusion"
+authors = ["SHIELD Team"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pydantic = "^2.0"
+beautifulsoup4 = "^4.12.0"
+tqdm = "^4.66.0"
+lxml = "^5.1.0"
+redis = "^5.0.0"
+requests = "^2.31.0"
+transformers = "^4.37.0"
+torch = "^2.2.0"
+thefuzz = "^0.20.0"
+xgboost = "^2.0.3"
+shap = "^0.44.1"
+scikit-learn = "^1.4.0"
+pandas = "^2.2.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

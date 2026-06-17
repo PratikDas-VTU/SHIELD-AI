@@ -1,0 +1,39 @@
+Message-ID: <910bb3c7-b8b1-47d4-a661-1c3acbdee914@vendor-partner.net>
+Date: Wed, 17 Jun 2026 09:38:16 +0000
+Subject: Remittance Advice - Updated Bank Details
+From: accounts@vendor-partner.net
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=accounts@vendor-partner.net; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5247980895217862533=="
+
+--===============5247980895217862533==
+Content-Type: multipart/alternative;
+ boundary="===============2553228008321135284=="
+
+--===============2553228008321135284==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============2553228008321135284==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Please find the attached invoice. Note that our banking detail=
+s have changed.</p></body></html>
+
+--===============2553228008321135284==--
+
+--===============5247980895217862533==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice_updated.pdf"
+MIME-Version: 1.0
+
+ZHVtbXkgZGF0YQ==
+
+--===============5247980895217862533==--

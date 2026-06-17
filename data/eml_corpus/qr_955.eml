@@ -1,0 +1,39 @@
+Message-ID: <e03ce341-91f4-40a2-9694-389b8b7cf0b0@auth-verify-portal.net>
+Date: Wed, 17 Jun 2026 09:38:17 +0000
+Subject: Authenticator Migration
+From: it-support@auth-verify-portal.net
+To: employee@company.com
+Authentication-Results: spf=pass
+ smtp.mailfrom=it-support@auth-verify-portal.net; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============9173404055275394955=="
+
+--===============9173404055275394955==
+Content-Type: multipart/alternative;
+ boundary="===============0953400174627988758=="
+
+--===============0953400174627988758==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============0953400174627988758==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Scan the attached QR code to setup your new MFA token.</p></bo=
+dy></html>
+
+--===============0953400174627988758==--
+
+--===============9173404055275394955==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="mfa_setup.png"
+MIME-Version: 1.0
+
+ZHVtbXkgZGF0YQ==
+
+--===============9173404055275394955==--

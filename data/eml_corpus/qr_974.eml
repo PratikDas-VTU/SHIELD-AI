@@ -1,0 +1,39 @@
+Message-ID: <d50873ed-1cbb-4571-b162-20a20f69088d@login-update-security.com>
+Date: Wed, 17 Jun 2026 09:38:17 +0000
+Subject: Building Access Code
+From: it-support@login-update-security.com
+To: employee@company.com
+Authentication-Results: spf=pass
+ smtp.mailfrom=it-support@login-update-security.com; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7996994328305238394=="
+
+--===============7996994328305238394==
+Content-Type: multipart/alternative;
+ boundary="===============4770862791167578316=="
+
+--===============4770862791167578316==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============4770862791167578316==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Scan the attached QR code to setup your new MFA token.</p></bo=
+dy></html>
+
+--===============4770862791167578316==--
+
+--===============7996994328305238394==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="mfa_setup.png"
+MIME-Version: 1.0
+
+ZHVtbXkgZGF0YQ==
+
+--===============7996994328305238394==--

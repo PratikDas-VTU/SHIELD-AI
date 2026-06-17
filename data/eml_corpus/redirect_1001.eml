@@ -1,0 +1,26 @@
+Message-ID: <aff3b357-f485-494d-953a-148d4670178c@login-update-security.com>
+Date: Wed, 17 Jun 2026 09:38:17 +0000
+Subject: Account Notification
+From: alerts@login-update-security.com
+To: employee@company.com
+Authentication-Results: spf=pass
+ smtp.mailfrom=alerts@login-update-security.com; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2641345168022137236=="
+
+--===============2641345168022137236==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============2641345168022137236==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Click <a href=3D'https://httpbin.org/redirect/3'>here</a> to v=
+iew your secure message.</p></body></html>
+
+--===============2641345168022137236==--

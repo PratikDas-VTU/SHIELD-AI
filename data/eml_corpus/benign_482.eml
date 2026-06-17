@@ -1,0 +1,26 @@
+Message-ID: <5bc6d754-3451-4ebc-b417-2d7861699fde@example.com>
+Date: Wed, 17 Jun 2026 09:38:15 +0000
+Subject: Invoice 40192
+From: user67@example.com
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=user67@example.com; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5130782617793320654=="
+
+--===============5130782617793320654==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============5130782617793320654==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hello, please see the attached document or let me know if you =
+have questions.</p></body></html>
+
+--===============5130782617793320654==--

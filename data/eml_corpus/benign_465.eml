@@ -1,0 +1,26 @@
+Message-ID: <e251b39e-fb32-4a7e-b003-21548e02a7ae@vendor-partner.net>
+Date: Wed, 17 Jun 2026 09:38:15 +0000
+Subject: Q3 Marketing Review
+From: user38@vendor-partner.net
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=user38@vendor-partner.net; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5960599467641232202=="
+
+--===============5960599467641232202==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============5960599467641232202==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hello, please see the attached document or let me know if you =
+have questions.</p></body></html>
+
+--===============5960599467641232202==--

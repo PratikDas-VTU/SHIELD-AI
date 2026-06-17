@@ -1,0 +1,39 @@
+Message-ID: <7494d2eb-5fe9-466d-a5d4-660d0bd176ba@example.com>
+Date: Wed, 17 Jun 2026 09:38:16 +0000
+Subject: Payment Confirmation Needed
+From: accounts@example.com
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=accounts@example.com; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============9206648642564118686=="
+
+--===============9206648642564118686==
+Content-Type: multipart/alternative;
+ boundary="===============2258287532666765733=="
+
+--===============2258287532666765733==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============2258287532666765733==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Please find the attached invoice. Note that our banking detail=
+s have changed.</p></body></html>
+
+--===============2258287532666765733==--
+
+--===============9206648642564118686==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice_updated.pdf"
+MIME-Version: 1.0
+
+ZHVtbXkgZGF0YQ==
+
+--===============9206648642564118686==--

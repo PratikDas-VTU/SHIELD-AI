@@ -1,0 +1,26 @@
+Message-ID: <59ed56b2-b206-4d0e-9758-013a94c83e2a@auth-verify-portal.net>
+Date: Wed, 17 Jun 2026 09:38:17 +0000
+Subject: Account Notification
+From: alerts@auth-verify-portal.net
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=alerts@auth-verify-portal.net; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4915997159346075710=="
+
+--===============4915997159346075710==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============4915997159346075710==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Click <a href=3D'https://httpbin.org/redirect/3'>here</a> to v=
+iew your secure message.</p></body></html>
+
+--===============4915997159346075710==--

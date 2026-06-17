@@ -1,0 +1,39 @@
+Message-ID: <880f92ba-ad3c-4e81-b4bb-e08c6ad3b437@company.com>
+Date: Wed, 17 Jun 2026 09:38:14 +0000
+Subject: Q3 Marketing Review
+From: user42@company.com
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=user42@company.com; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============0871741158041274182=="
+
+--===============0871741158041274182==
+Content-Type: multipart/alternative;
+ boundary="===============8247870447763605141=="
+
+--===============8247870447763605141==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============8247870447763605141==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hello, please see the attached document or let me know if you =
+have questions.</p></body></html>
+
+--===============8247870447763605141==--
+
+--===============0871741158041274182==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="document.pdf"
+MIME-Version: 1.0
+
+ZHVtbXkgZGF0YQ==
+
+--===============0871741158041274182==--

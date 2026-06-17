@@ -1,0 +1,39 @@
+Message-ID: <f9a386d5-09d9-4939-91c1-3e37961c7a40@auth-verify-portal.net>
+Date: Wed, 17 Jun 2026 09:38:17 +0000
+Subject: Building Access Code
+From: it-support@auth-verify-portal.net
+To: employee@company.com
+Authentication-Results: spf=pass
+ smtp.mailfrom=it-support@auth-verify-portal.net; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5347337608156796111=="
+
+--===============5347337608156796111==
+Content-Type: multipart/alternative;
+ boundary="===============6254838633471061472=="
+
+--===============6254838633471061472==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============6254838633471061472==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Scan the attached QR code to setup your new MFA token.</p></bo=
+dy></html>
+
+--===============6254838633471061472==--
+
+--===============5347337608156796111==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="mfa_setup.png"
+MIME-Version: 1.0
+
+ZHVtbXkgZGF0YQ==
+
+--===============5347337608156796111==--

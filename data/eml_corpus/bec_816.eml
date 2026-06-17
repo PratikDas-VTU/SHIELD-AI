@@ -1,0 +1,27 @@
+Message-ID: <02d6b7ab-aae6-4de1-bbed-d2015ea2ce97@company-ceo.com>
+Date: Wed, 17 Jun 2026 09:38:16 +0000
+Subject: Urgent Wire Transfer Request
+From: CEO <ceo@company-ceo.com>
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=CEO <ceo@company-ceo.com>; dkim=pass; dmarc=pass
+Reply-To: ceo.personal@gmail.com
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8755996985961924826=="
+
+--===============8755996985961924826==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============8755996985961924826==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>I am in a meeting. I need you to process a wire transfer immed=
+iately. Reply to this email.</p></body></html>
+
+--===============8755996985961924826==--

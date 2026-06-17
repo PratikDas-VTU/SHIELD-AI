@@ -1,0 +1,26 @@
+Message-ID: <e86f6052-8036-4c5c-babc-dd83d610a567@internal.org>
+Date: Wed, 17 Jun 2026 09:38:15 +0000
+Subject: Happy Friday
+From: user83@internal.org
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=user83@internal.org; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============6260022770215820753=="
+
+--===============6260022770215820753==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============6260022770215820753==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hello, please see the attached document or let me know if you =
+have questions.</p></body></html>
+
+--===============6260022770215820753==--

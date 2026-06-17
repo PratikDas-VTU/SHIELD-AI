@@ -1,0 +1,26 @@
+Message-ID: <02f1c980-84ed-404f-aacd-e449f09201fe@secure-msg-center.org>
+Date: Wed, 17 Jun 2026 09:38:16 +0000
+Subject: URGENT: Password Expiry Notice
+From: security@secure-msg-center.org
+To: employee@company.com
+Authentication-Results:
+ spf=fail smtp.mailfrom=security@secure-msg-center.org; dkim=fail; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0159808747368097779=="
+
+--===============0159808747368097779==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============0159808747368097779==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Your password expires in 24 hours. Click <a href=3D'https://gi=
+thub.com/login'>here</a> to update it immediately.</p></body></html>
+
+--===============0159808747368097779==--

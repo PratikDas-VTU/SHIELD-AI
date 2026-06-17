@@ -1,0 +1,26 @@
+Message-ID: <59b9a3f2-1c64-4827-8c5e-3346857faf10@example.com>
+Date: Wed, 17 Jun 2026 09:38:15 +0000
+Subject: Project Sync
+From: user92@example.com
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=user92@example.com; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5646267496194784709=="
+
+--===============5646267496194784709==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============5646267496194784709==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hello, please see the attached document or let me know if you =
+have questions.</p></body></html>
+
+--===============5646267496194784709==--

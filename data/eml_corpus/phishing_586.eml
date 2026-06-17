@@ -1,0 +1,26 @@
+Message-ID: <b4cb3fa0-d626-4994-a938-7ad1a7b12536@auth-verify-portal.net>
+Date: Wed, 17 Jun 2026 09:38:16 +0000
+Subject: Security Alert: New Login
+From: security@auth-verify-portal.net
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=security@auth-verify-portal.net; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2131476348217722229=="
+
+--===============2131476348217722229==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============2131476348217722229==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Your password expires in 24 hours. Click <a href=3D'https://gi=
+thub.com/login'>here</a> to update it immediately.</p></body></html>
+
+--===============2131476348217722229==--

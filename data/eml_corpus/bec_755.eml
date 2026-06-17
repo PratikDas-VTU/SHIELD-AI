@@ -1,0 +1,27 @@
+Message-ID: <3b58bebd-9f83-4d57-91bc-3f89f04ffa41@c0mpany.com>
+Date: Wed, 17 Jun 2026 09:38:16 +0000
+Subject: Are you at your desk?
+From: CEO <ceo@c0mpany.com>
+To: employee@company.com
+Authentication-Results:
+ spf=fail smtp.mailfrom=CEO <ceo@c0mpany.com>; dkim=fail; dmarc=pass
+Reply-To: ceo.personal@yahoo.com
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5110468022853450065=="
+
+--===============5110468022853450065==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============5110468022853450065==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>I am in a meeting. I need you to process a wire transfer immed=
+iately. Reply to this email.</p></body></html>
+
+--===============5110468022853450065==--

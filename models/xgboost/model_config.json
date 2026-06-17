@@ -1,0 +1,78 @@
+{
+    "feature_names": [
+        "Auth_SPF_Fail",
+        "Auth_DKIM_Fail",
+        "Brand_Mismatch",
+        "TI_URL_Hit",
+        "TI_IP_Score",
+        "NLP_Ham",
+        "NLP_Phishing",
+        "NLP_Fraud",
+        "Num_Attachments",
+        "Num_URLs",
+        "Auth_DMARC_Fail",
+        "Sender_Age",
+        "Graph_Trust",
+        "Is_First_Seen",
+        "Reply_Chain_Verified",
+        "Days_Since_Last_Seen",
+        "Freq_Score",
+        "Time_Anomaly",
+        "Volume_Anomaly",
+        "Attachment_Anomaly",
+        "Geo_Device_Anomaly",
+        "Baseline_Confidence",
+        "Has_Financial_Data",
+        "Account_Change_Anomaly",
+        "Beneficiary_Mismatch_Anomaly",
+        "OCR_Fallback_Required",
+        "Vendor_Financial_Confidence",
+        "QR_Risk",
+        "CrossModal_Brand_Conflict",
+        "Link_Risk"
+    ],
+    "num_features": 30,
+    "schema_version": "v5-30f",
+    "thresholds": {
+        "suspicious": 0.298843,
+        "malicious": 0.962531
+    },
+    "metrics": {
+        "test_roc_auc": 0.675751,
+        "test_pr_auc": 0.588194,
+        "test_f1": 0.679472,
+        "test_precision": 0.584912,
+        "test_recall": 0.810501,
+        "test_accuracy": 0.648067,
+        "train_samples": 18204,
+        "test_samples": 4552,
+        "positive_rate": 0.4603
+    },
+    "disabled_features": [
+        {
+            "index": 11,
+            "name": "Sender_Age",
+            "reason": "No WHOIS integration v1.0"
+        },
+        {
+            "index": 24,
+            "name": "Beneficiary_Mismatch_Anomaly",
+            "reason": "Payee extraction not implemented v1.0"
+        },
+        {
+            "index": 27,
+            "name": "QR_Risk",
+            "reason": "Zero in training data; real values from Phase A.2"
+        },
+        {
+            "index": 28,
+            "name": "CrossModal_Brand_Conflict",
+            "reason": "Zero in training data; real values from Phase A.2"
+        },
+        {
+            "index": 29,
+            "name": "Link_Risk",
+            "reason": "Zero in training data; real values from Phase A.2"
+        }
+    ]
+}

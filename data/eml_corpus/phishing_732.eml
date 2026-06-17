@@ -1,0 +1,26 @@
+Message-ID: <26aed325-019b-42aa-b93a-95c86227b76c@login-update-security.com>
+Date: Wed, 17 Jun 2026 09:38:16 +0000
+Subject: Action Required: Account Suspended
+From: security@login-update-security.com
+To: employee@company.com
+Authentication-Results: spf=pass
+ smtp.mailfrom=security@login-update-security.com; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============3913789457709162528=="
+
+--===============3913789457709162528==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============3913789457709162528==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Your password expires in 24 hours. Click <a href=3D'https://gi=
+thub.com/login'>here</a> to update it immediately.</p></body></html>
+
+--===============3913789457709162528==--

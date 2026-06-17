@@ -1,0 +1,26 @@
+Message-ID: <61ae9a95-b9c6-4a3d-8cac-2591ff53927d@secure-msg-center.org>
+Date: Wed, 17 Jun 2026 09:38:16 +0000
+Subject: Action Required: Account Suspended
+From: security@secure-msg-center.org
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=security@secure-msg-center.org; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============7562748795335901652=="
+
+--===============7562748795335901652==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============7562748795335901652==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Your password expires in 24 hours. Click <a href=3D'https://gi=
+thub.com/login'>here</a> to update it immediately.</p></body></html>
+
+--===============7562748795335901652==--

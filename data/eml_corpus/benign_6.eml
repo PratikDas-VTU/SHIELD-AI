@@ -1,0 +1,26 @@
+Message-ID: <25147fa3-1ba6-48b0-ac88-5b0cb3aff70b@example.com>
+Date: Wed, 17 Jun 2026 09:38:14 +0000
+Subject: Lunch tomorrow?
+From: user3@example.com
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=user3@example.com; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1452430527481250487=="
+
+--===============1452430527481250487==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============1452430527481250487==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hello, please see the attached document or let me know if you =
+have questions.</p></body></html>
+
+--===============1452430527481250487==--

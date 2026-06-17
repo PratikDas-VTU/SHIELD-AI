@@ -1,0 +1,26 @@
+Message-ID: <b0b7002c-4690-45d3-ba24-16c24b1c8149@secure-msg-center.org>
+Date: Wed, 17 Jun 2026 09:38:15 +0000
+Subject: Security Alert: New Login
+From: security@secure-msg-center.org
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=security@secure-msg-center.org; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0797263090248625717=="
+
+--===============0797263090248625717==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============0797263090248625717==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Your password expires in 24 hours. Click <a href=3D'https://gi=
+thub.com/login'>here</a> to update it immediately.</p></body></html>
+
+--===============0797263090248625717==--

@@ -1,0 +1,39 @@
+Message-ID: <8c9d8ed9-00da-43ca-8c15-402bb1c923bf@vendor-partner.net>
+Date: Wed, 17 Jun 2026 09:38:16 +0000
+Subject: Overdue Invoice #9910
+From: accounts@vendor-partner.net
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=accounts@vendor-partner.net; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2670471891248645040=="
+
+--===============2670471891248645040==
+Content-Type: multipart/alternative;
+ boundary="===============3930443406127555311=="
+
+--===============3930443406127555311==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============3930443406127555311==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Please find the attached invoice. Note that our banking detail=
+s have changed.</p></body></html>
+
+--===============3930443406127555311==--
+
+--===============2670471891248645040==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice_updated.pdf"
+MIME-Version: 1.0
+
+ZHVtbXkgZGF0YQ==
+
+--===============2670471891248645040==--

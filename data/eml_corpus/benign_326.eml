@@ -1,0 +1,26 @@
+Message-ID: <6ee121c0-e7e6-4bf4-bb34-b4d0e5624c10@internal.org>
+Date: Wed, 17 Jun 2026 09:38:15 +0000
+Subject: Project Sync
+From: user63@internal.org
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=user63@internal.org; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============9146703366404640433=="
+
+--===============9146703366404640433==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============9146703366404640433==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hello, please see the attached document or let me know if you =
+have questions.</p></body></html>
+
+--===============9146703366404640433==--

@@ -1,0 +1,26 @@
+Message-ID: <b33661c8-b46c-4a49-baa4-848b066df629@auth-verify-portal.net>
+Date: Wed, 17 Jun 2026 09:38:16 +0000
+Subject: Action Required: Account Suspended
+From: security@auth-verify-portal.net
+To: employee@company.com
+Authentication-Results:
+ spf=fail smtp.mailfrom=security@auth-verify-portal.net; dkim=fail; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5301313987743816941=="
+
+--===============5301313987743816941==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============5301313987743816941==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Your password expires in 24 hours. Click <a href=3D'https://gi=
+thub.com/login'>here</a> to update it immediately.</p></body></html>
+
+--===============5301313987743816941==--

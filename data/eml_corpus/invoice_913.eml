@@ -1,0 +1,39 @@
+Message-ID: <db553c9d-d810-4ff7-bd1c-dd6951fe36a0@internal.org>
+Date: Wed, 17 Jun 2026 09:38:16 +0000
+Subject: Overdue Invoice #9910
+From: accounts@internal.org
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=accounts@internal.org; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7935881815167957917=="
+
+--===============7935881815167957917==
+Content-Type: multipart/alternative;
+ boundary="===============5474404278672103626=="
+
+--===============5474404278672103626==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============5474404278672103626==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Please find the attached invoice. Note that our banking detail=
+s have changed.</p></body></html>
+
+--===============5474404278672103626==--
+
+--===============7935881815167957917==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice_updated.pdf"
+MIME-Version: 1.0
+
+ZHVtbXkgZGF0YQ==
+
+--===============7935881815167957917==--

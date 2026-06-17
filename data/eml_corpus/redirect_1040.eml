@@ -1,0 +1,26 @@
+Message-ID: <94f6f589-78e5-40bb-b06d-9cefc6655ba8@secure-msg-center.org>
+Date: Wed, 17 Jun 2026 09:38:17 +0000
+Subject: Account Notification
+From: alerts@secure-msg-center.org
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=alerts@secure-msg-center.org; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8092501846938159510=="
+
+--===============8092501846938159510==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============8092501846938159510==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Click <a href=3D'https://httpbin.org/redirect/3'>here</a> to v=
+iew your secure message.</p></body></html>
+
+--===============8092501846938159510==--

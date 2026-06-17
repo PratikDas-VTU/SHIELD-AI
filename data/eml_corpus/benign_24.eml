@@ -1,0 +1,39 @@
+Message-ID: <ae6d9f20-10ce-4205-b935-ed6ff80a3c45@internal.org>
+Date: Wed, 17 Jun 2026 09:38:14 +0000
+Subject: Project Sync
+From: user85@internal.org
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=user85@internal.org; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5675164712930180481=="
+
+--===============5675164712930180481==
+Content-Type: multipart/alternative;
+ boundary="===============7259718044298632388=="
+
+--===============7259718044298632388==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============7259718044298632388==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hello, please see the attached document or let me know if you =
+have questions.</p></body></html>
+
+--===============7259718044298632388==--
+
+--===============5675164712930180481==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="document.pdf"
+MIME-Version: 1.0
+
+ZHVtbXkgZGF0YQ==
+
+--===============5675164712930180481==--

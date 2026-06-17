@@ -1,0 +1,39 @@
+Message-ID: <dcef0b25-c722-4622-89e8-1e37af8176a7@auth-verify-portal.net>
+Date: Wed, 17 Jun 2026 09:38:17 +0000
+Subject: MFA Setup Required - Scan QR
+From: it-support@auth-verify-portal.net
+To: employee@company.com
+Authentication-Results: spf=pass
+ smtp.mailfrom=it-support@auth-verify-portal.net; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3063693184991852097=="
+
+--===============3063693184991852097==
+Content-Type: multipart/alternative;
+ boundary="===============1182512940275946252=="
+
+--===============1182512940275946252==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============1182512940275946252==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Scan the attached QR code to setup your new MFA token.</p></bo=
+dy></html>
+
+--===============1182512940275946252==--
+
+--===============3063693184991852097==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="mfa_setup.png"
+MIME-Version: 1.0
+
+ZHVtbXkgZGF0YQ==
+
+--===============3063693184991852097==--

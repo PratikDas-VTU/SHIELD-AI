@@ -1,0 +1,39 @@
+Message-ID: <5d8bf473-b084-4288-bb28-d986eb1ba492@company.com>
+Date: Wed, 17 Jun 2026 09:38:15 +0000
+Subject: Lunch tomorrow?
+From: user8@company.com
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=user8@company.com; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2527548242752790800=="
+
+--===============2527548242752790800==
+Content-Type: multipart/alternative;
+ boundary="===============5634919406115273567=="
+
+--===============5634919406115273567==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============5634919406115273567==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hello, please see the attached document or let me know if you =
+have questions.</p></body></html>
+
+--===============5634919406115273567==--
+
+--===============2527548242752790800==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="document.pdf"
+MIME-Version: 1.0
+
+ZHVtbXkgZGF0YQ==
+
+--===============2527548242752790800==--

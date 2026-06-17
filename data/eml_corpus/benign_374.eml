@@ -1,0 +1,26 @@
+Message-ID: <a011d594-58b3-4215-92e2-c4ca732660ea@company.com>
+Date: Wed, 17 Jun 2026 09:38:15 +0000
+Subject: Q3 Marketing Review
+From: user1@company.com
+To: employee@company.com
+Authentication-Results:
+ spf=pass smtp.mailfrom=user1@company.com; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============7881992176666828223=="
+
+--===============7881992176666828223==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please view this email in an HTML client.
+
+--===============7881992176666828223==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hello, please see the attached document or let me know if you =
+have questions.</p></body></html>
+
+--===============7881992176666828223==--
