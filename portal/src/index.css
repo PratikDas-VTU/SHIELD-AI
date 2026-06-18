@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Core Palette */
+  --bg-primary: #0f1115;
+  --bg-secondary: #171920;
+  --bg-tertiary: #1f222d;
+  
+  --text-primary: #f0f1f5;
+  --text-secondary: #a1a5b5;
+  --text-muted: #6e7282;
+
+  /* Operational SOC Colors */
+  --color-clean: #2ecc71;       /* Green */
+  --color-suspicious: #f39c12;  /* Amber */
+  --color-malicious: #e74c3c;   /* Red */
+  --color-info: #00d2ff;        /* Cyan */
+
+  --color-clean-bg: rgba(46, 204, 113, 0.1);
+  --color-suspicious-bg: rgba(243, 156, 18, 0.1);
+  --color-malicious-bg: rgba(231, 76, 60, 0.1);
+  --color-info-bg: rgba(0, 210, 255, 0.1);
+
+  /* Glassmorphism Accents */
+  --glass-bg: rgba(23, 25, 32, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.05);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Layout */
+.app-container {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: var(--bg-secondary);
+  border-right: 1px solid var(--glass-border);
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 0;
+}
+
+.sidebar-logo {
+  padding: 0 1.5rem 2rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-info);
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.nav-item {
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  border-left: 3px solid transparent;
+}
+
+.nav-item:hover, .nav-item.active {
+  color: var(--text-primary);
+  background-color: var(--bg-tertiary);
+  border-left-color: var(--color-info);
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.topbar {
+  height: 64px;
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--glass-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+}
+
+.content-area {
+  flex: 1;
+  overflow-y: auto;
+  padding: 2rem;
+}
+
+/* Glass Panels */
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: var(--glass-shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.glass-panel:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.4);
+}
+
+/* Typography */
+h1, h2, h3 {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+h1 { font-size: 1.75rem; margin-bottom: 1.5rem; }
+h2 { font-size: 1.25rem; margin-bottom: 1rem; }
+h3 { font-size: 1rem; margin-bottom: 0.5rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.5px;}
+
+/* Badges */
+.badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.badge-clean { background: var(--color-clean-bg); color: var(--color-clean); border: 1px solid var(--color-clean); }
+.badge-suspicious { background: var(--color-suspicious-bg); color: var(--color-suspicious); border: 1px solid var(--color-suspicious); }
+.badge-malicious { background: var(--color-malicious-bg); color: var(--color-malicious); border: 1px solid var(--color-malicious); }
+.badge-info { background: var(--color-info-bg); color: var(--color-info); border: 1px solid var(--color-info); }
+
+/* Buttons */
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'Inter', sans-serif;
+}
+
+.btn-primary {
+  background-color: var(--color-info);
+  color: var(--bg-primary);
+}
+.btn-primary:hover { background-color: #00b8e6; }
+
+.btn-outline {
+  background-color: transparent;
+  border: 1px solid var(--glass-border);
+  color: var(--text-primary);
+}
+.btn-outline:hover { background-color: var(--bg-tertiary); }
+
+.btn-malicious {
+  background-color: var(--color-malicious-bg);
+  color: var(--color-malicious);
+  border: 1px solid var(--color-malicious);
+}
+.btn-malicious:hover { background-color: rgba(231, 76, 60, 0.2); }
+
+.btn-clean {
+  background-color: var(--color-clean-bg);
+  color: var(--color-clean);
+  border: 1px solid var(--color-clean);
+}
+.btn-clean:hover { background-color: rgba(46, 204, 113, 0.2); }
+
+/* Grid Utilities */
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+
+/* Timeline */
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--glass-border);
+}
+.timeline-item {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+.timeline-item:last-child { margin-bottom: 0; }
+.timeline-node {
+  position: absolute;
+  left: -2rem;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--bg-secondary);
+  border: 2px solid var(--text-muted);
+  z-index: 1;
+}
+.timeline-node.Clean { border-color: var(--color-clean); background: var(--color-clean-bg); }
+.timeline-node.Suspicious { border-color: var(--color-suspicious); background: var(--color-suspicious-bg); }
+.timeline-node.Malicious { border-color: var(--color-malicious); background: var(--color-malicious-bg); }
